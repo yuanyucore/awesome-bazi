@@ -26,6 +26,7 @@ Bazi, also known as the **Four Pillars of Destiny**, is a traditional Chinese as
 *   [YuanYu](https://www.yuanyucore.com/en/free-bazi-chart-calculator) - A comprehensive Bazi chart calculator featuring elemental balance, luck pillars (Da Yun), and relationship compatibility.
 *   [Astro-Databank Bazi Tools](https://www.astro.com) - Astrological database tools that sometimes include eastern system integrations.
 *   [Jyotish/Bazi Finder](https://bazi-calculator.com/) - A simple tool for basic pillar calculation.
+*   [BaZiTurn](https://baziturn.com) - A free, no-signup Traditional Chinese BaZi chart and two-person compatibility web app with in-browser calculation and true solar time correction.
 
 ## Developer Tools & Libraries
 
