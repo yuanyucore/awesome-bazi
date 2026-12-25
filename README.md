@@ -34,6 +34,7 @@ Bazi, also known as the **Four Pillars of Destiny**, is a traditional Chinese as
 *   [Lunar-TypeScript](https://github.com/670a51da/lunar-typescript) - A powerful library for converting between solar (Gregorian) calendars and the Chinese lunar/solar calendars (includes Bazi stems and branches).
 *   [bazi-calculator (npm)](https://www.npmjs.com/) - JavaScript/TypeScript utilities for calculating the four pillars.
 *   [pyswisseph](https://github.com/astronexus/pyswisseph) - Python bindings for the Swiss Ephemeris, useful for calculating precise solar terms (Jie Qi) required for Bazi.
+*   [SmartBaZi MCP](https://github.com/mazycc/smartbazi-mcp) - Open-source MIT TypeScript MCP server with deterministic True Solar Time, historical IANA DST, Ten Gods, Da Yun cycles, and compatibility calculations.
 
 ## APIs & Data Services
 
