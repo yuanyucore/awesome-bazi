@@ -44,6 +44,7 @@ Bazi, also known as the **Four Pillars of Destiny**, is a traditional Chinese as
 ## Educational Resources
 
 *Articles, courses, and guides to learn the fundamentals of Bazi.*
+*   [Tieban Shenshu — Open Research Knowledge Base](https://github.com/tiebanshenshuapp-bot/tiebanshenshu) - Four-language (Simplified Chinese / Hong Kong / Taiwan / English) open research notes on Tieban Shenshu (铁板神数), the numbered-verdict system adjacent to Bazi. Every claim is tagged with a five-level evidence tier (primary source / traditional saying / academic discussion / community explanation / fictional sample) and traced to book, volume and edition. Includes a four-pillar (四柱) chart generator with true-solar-time correction, plus 8 zero-install browser tools. Code MIT / docs CC BY 4.0.
 
 *   [Introduction to the Day Master](https://www.yuanyucore.com/en/knowledge/bazi) - A beginner-friendly breakdown of the ten Day Masters and how they influence personality, strengths, challenges, and life path.
 *   [Understanding the Ten Gods (Shi Shen)](https://www.yuanyucore.com/en/knowledge/10-gods) - An explanation of how the day master interacts with other elements in a chart.
